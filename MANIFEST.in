@@ -1,0 +1,11 @@
+# sdist 也必须是「完整可读」的：只装 wheel 的人拿得到运行时，
+# 只装 sdist 的人得拿得到法源与模板，否则审计无从谈起。
+include CHANGELOG.md
+include HOW_TO_PUBLISH.md
+include README.md
+include README_zh.md
+include .pre-commit-hooks.yaml
+recursive-include docs *.md
+recursive-include src/nova_idd/templates *.md
+recursive-include tests *.py
+global-exclude __pycache__/* *.py[co] .DS_Store

@@ -1,0 +1,19 @@
+# 供其它仓库引用：`repo: https://github.com/eagleye-china/nova-idd`
+# 用法见 docs/IDD_ENTERPRISE.md §7：pre-commit 早失败，CI 定生死（权威在 CI）。
+- id: nova-idd-check
+  name: nova-idd · IDD 门禁（无意图，不代码）
+  description: 变更准入判定 R1–R4，只看暂存区，5 秒内失败。
+  entry: nova-idd check --staged
+  language: python
+  pass_filenames: false
+  always_run: true
+  stages: [pre-commit]
+
+- id: nova-idd-audit
+  name: nova-idd · 覆盖率审计（手动/发版前）
+  description: 全库覆盖率报表；配 --fail-under 可作发布闸。
+  entry: nova-idd audit
+  language: python
+  pass_filenames: false
+  always_run: true
+  stages: [manual]

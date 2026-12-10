@@ -1,0 +1,3 @@
+# GitHub 仓库页 Sponsor 按钮：仅跳转至自定义赞助页，不启用 GitHub 托管收款计划。
+# 仅写 custom，不写 github（未加入 GitHub Sponsors），无需 Stripe / W-8BEN / 律师。
+custom: ["https://ifdian.net/a/eagleye168600"]
